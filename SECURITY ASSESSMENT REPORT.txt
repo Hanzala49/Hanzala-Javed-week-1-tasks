@@ -1,0 +1,32 @@
+SECURITY ASSESSMENT REPORT
+=========================
+
+Application: OWASP Juice Shop
+
+VULNERABILITIES FOUND:
+----------------------
+
+1. CROSS-SITE SCRIPTING (XSS)
+   Location: Search box
+   Test: <script>alert('XSS')</script>
+   Result: Popup appeared 
+   Risk: High
+  
+
+2. SQL INJECTION
+   Location: Login page
+   Test: ' OR '1'='1
+   Result: Login bypassed 
+   Risk: Critical
+   
+
+3. WEAK PASSWORD POLICY
+   Observation: Accepted 3-character password
+   Risk: Medium
+   
+
+4. INFORMATION DISCLOSURE
+   Location: Error messages/API responses
+   Observation: Stack traces visible
+   Risk: Low
+
